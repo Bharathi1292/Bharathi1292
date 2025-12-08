@@ -4,6 +4,20 @@
 
 I build **cloud-based data pipelines, dashboards, and analytics tools** to generate actionable insights from complex datasets. Experienced in **ETL workflows, Delta Lake, Informatica, real-time streaming, and data visualization**.
 
+I’m currently participating in a full-time intensive **Python and AI Program** at Lexicon (40 hours/week), where I’m gaining hands-on experience across multiple areas:
+
+Basic Programming: Python, object-oriented programming, and data processing
+
+Databases: MongoDB and SQLite
+
+Web Development: Building web applications using HTML, JavaScript, and Django
+
+Development Tools & Environment: Anaconda, Docker, Git/GitHub, Trello, and Jira
+
+Artificial Intelligence & Machine Learning: Foundations of AI, machine learning, deep learning with Scikit-Learn and TensorFlow
+
+AI in Practice: Applying AI in professional environments, including prompt engineering, automation, and cloud-based data analysis (Azure), with the opportunity to take the AI-900 certification
+
 ---
 
 ## 🛠 Tech Stack & Skills

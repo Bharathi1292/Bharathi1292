@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Bharathi Dibbidi
 
-**Junior Data Engineer | Informatica, SQL, Python, PySpark, Azure | Dashboard & Data Pipeline Developer**
+**Data Engineer | Informatica, SQL, Python, PySpark, Azure | Dashboard & Data Pipeline Developer**
 
 I build **cloud-based data pipelines, dashboards, and analytics tools** to generate actionable insights from complex datasets. Experienced in **ETL workflows, Delta Lake, Informatica, real-time streaming, and data visualization**.
 

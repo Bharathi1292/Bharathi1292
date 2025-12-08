@@ -36,8 +36,6 @@ I build **cloud-based data pipelines, dashboards, and analytics tools** to gener
 - Multi-page UI with logs, job tracing, ingestion stats, and scheduling trends  
 - Improved operational visibility and reduced troubleshooting time  
 
-*(Add a 3rd project if you want)*
-
 ---
 
 ## 📫 Connect with Me
